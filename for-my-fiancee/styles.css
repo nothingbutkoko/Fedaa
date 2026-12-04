@@ -1,0 +1,254 @@
+:root {
+  --cream: #f4efe8;
+  --paper: #fffaf6;
+  --ink: #3c2a2e;
+  --rose: #8e3b4e;
+  --rose-deep: #6e2c3d;
+  --blush: #f0d2cc;
+  --gold: #a68462;
+  --muted: #7d6560;
+  --shadow: 0 24px 60px rgba(90, 42, 52, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--cream);
+  font-family: "Outfit", "Segoe UI", sans-serif;
+  font-weight: 300;
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+}
+
+.wash {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 15% 0%, rgba(240, 210, 204, 0.9), transparent 46%),
+    radial-gradient(ellipse at 90% 20%, rgba(166, 132, 98, 0.16), transparent 42%),
+    radial-gradient(ellipse at 50% 100%, rgba(142, 59, 78, 0.08), transparent 50%);
+}
+
+.hero,
+main,
+footer {
+  position: relative;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 4.5rem 1.5rem 5rem;
+}
+
+.rings {
+  position: relative;
+  width: 92px;
+  height: 52px;
+  margin-bottom: 1.75rem;
+}
+
+.rings span {
+  position: absolute;
+  top: 0;
+  width: 48px;
+  height: 48px;
+  border: 1.5px solid var(--gold);
+  border-radius: 50%;
+}
+
+.rings span:first-child {
+  left: 4px;
+}
+
+.rings span:last-child {
+  right: 4px;
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  color: var(--rose);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(4.5rem, 12vw, 7.5rem);
+  font-weight: 400;
+  line-height: 0.9;
+  color: var(--rose-deep);
+}
+
+.lede {
+  max-width: 28rem;
+  margin: 1.25rem 0 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.seal {
+  margin-top: 2.25rem;
+  padding: 0.85rem 1.6rem;
+  border: 1px solid rgba(142, 59, 78, 0.35);
+  border-radius: 999px;
+  color: var(--rose-deep);
+  background: rgba(255, 250, 246, 0.7);
+  text-decoration: none;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  font-weight: 500;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.seal:hover {
+  background: #fff;
+  transform: translateY(-1px);
+}
+
+.script {
+  margin: 0 0 0.4rem;
+  font-family: "Great Vibes", cursive;
+  font-size: 2rem;
+  color: var(--rose);
+  line-height: 1;
+}
+
+main {
+  padding: 0 1.25rem 4rem;
+}
+
+.letter {
+  max-width: 40rem;
+  margin: -2.5rem auto 0;
+  padding: 3.25rem 2.2rem 2.8rem;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(166, 132, 98, 0.22);
+}
+
+.letter p {
+  margin: 0 0 1.15rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+.letter p:first-of-type {
+  margin-bottom: 1.4rem;
+}
+
+.signoff {
+  margin-top: 1.8rem !important;
+  margin-bottom: 0 !important;
+}
+
+.signoff span {
+  display: inline-block;
+  margin-top: 0.35rem;
+  font-family: "Great Vibes", cursive;
+  font-size: 2.6rem;
+  color: var(--rose-deep);
+  line-height: 1.2;
+}
+
+.reasons {
+  max-width: 46rem;
+  margin: 4.5rem auto 0;
+  text-align: center;
+}
+
+.reasons h2,
+.promise h2 {
+  margin: 0.2rem 0 1.4rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(2.2rem, 5vw, 3.1rem);
+  letter-spacing: -0.02em;
+}
+
+.reasons ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+}
+
+.reasons li {
+  padding: 1.25rem 1.2rem;
+  background: rgba(255, 250, 246, 0.72);
+  border: 1px solid rgba(166, 132, 98, 0.18);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.3rem;
+}
+
+.promise {
+  max-width: 40rem;
+  margin: 4rem auto 0;
+  padding: 3rem 2rem;
+  text-align: center;
+  color: #f8efe9;
+  background: linear-gradient(165deg, #8e3b4e, #6e2c3d);
+}
+
+.promise .script {
+  color: #f0d2cc;
+}
+
+.promise p:last-child {
+  margin: 0 auto;
+  max-width: 32rem;
+  font-size: 1.05rem;
+  font-weight: 300;
+}
+
+footer {
+  padding: 3.5rem 1.5rem 4rem;
+  text-align: center;
+}
+
+footer .script {
+  margin: 0;
+  font-size: 3rem;
+  color: var(--rose-deep);
+}
+
+@media (min-width: 720px) {
+  .letter {
+    padding: 4rem 3.5rem 3.4rem;
+  }
+
+  .reasons ul {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .seal {
+    transition: none;
+  }
+}
